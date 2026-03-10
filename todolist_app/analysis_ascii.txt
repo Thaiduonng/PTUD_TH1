@@ -1,0 +1,6 @@
+Analyzing todolist_app...                                       
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:160:76 - deprecated_member_use
+  error - The argument type 'Iterable<Chip>' can't be assigned to the parameter type 'List<Widget>'.  - lib\main.dart:175:29 - argument_type_not_assignable
+   info - The private field _tags could be 'final' - lib\widgets\dialogs.dart:24:16 - prefer_final_fields
+
